@@ -1,4 +1,4 @@
-﻿import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import {
   Phone, ArrowRight, Zap, Shield, Wrench, Lightbulb, Power, Settings,
   AlertTriangle, Home, Building2, Clock, CheckCircle2, MapPin, Star,
@@ -44,10 +44,10 @@ const whyChooseItems = [
 const homeFAQs = generalFAQs.slice(0, 6);
 
 export default function HomePage() {
-  const structuredData = {
-    ...localBusinessSchema,
-    ...faqSchema(homeFAQs),
-  };
+  const structuredData = [
+    localBusinessSchema,
+    faqSchema(homeFAQs),
+  ];
 
   return (
     <>

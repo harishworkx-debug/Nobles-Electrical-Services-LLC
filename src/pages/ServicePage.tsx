@@ -1,9 +1,15 @@
 import { Navigate, Link } from 'react-router-dom';
-import * as Icons from 'lucide-react';
 import {
   ArrowRight, CheckCircle2, ChevronRight, Star, Shield,
   DollarSign, AlertTriangle, MapPin, Phone, MessageSquare,
+  Zap, Wrench, Power, Home, Settings, Lightbulb, Building2,
+  ClipboardCheck, Plug, CircuitBoard,
 } from 'lucide-react';
+
+const iconMap: Record<string, typeof Zap> = {
+  Zap, Wrench, Power, AlertTriangle, Home, Shield,
+  Settings, Lightbulb, Building2, ClipboardCheck, Plug, CircuitBoard,
+};
 import SEO from '@/components/SEO';
 import CallCTA from '@/components/CallCTA';
 import FinalCTA from '@/components/FinalCTA';
@@ -49,7 +55,7 @@ export default function ServicePage({ serviceSlug }: { serviceSlug?: string }) {
           src={service.image}
           alt={service.imageAlt}
           className="absolute inset-0 h-full w-full object-cover opacity-25"
-          loading="lazy"
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-navy-950 via-navy-950/95 to-navy-900/60" />
         <div className="container-x relative">
@@ -221,7 +227,7 @@ export default function ServicePage({ serviceSlug }: { serviceSlug?: string }) {
           </div>
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2">
             {service.needs.map((need, i) => {
-              const Icon = (Icons[need.icon as keyof typeof Icons] || Icons.Zap) as Icons.LucideIcon;
+              const Icon = iconMap[need.icon] || Zap;
               return (
                 <div key={i} className="rounded-2xl border border-graphite-200/80 bg-white p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-0.5">
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-amber-500/10 text-amber-600">

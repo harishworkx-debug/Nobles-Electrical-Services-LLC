@@ -1,4 +1,4 @@
-﻿export interface LocationData {
+export interface LocationData {
   city: string;
   stateAbbr: string;
   slug: string;
@@ -85,7 +85,7 @@ export const locations: LocationData[] = [
     serviceSlug: 'electrician',
     serviceTitle: 'Electrician',
     metaTitle: 'Electrician in Baton Rouge, LA | Nobles Electrical Services',
-    metaDescription: 'Licensed electrician serving Baton Rouge, LA. Dispatched from Zachary. Expert panel upgrades, older home rewiring, lighting & commercial service. Call 225-545-1284.',
+    metaDescription: 'Licensed electrician serving Baton Rouge, LA. Electrical safety inspections in Baton Rouge homes, circuit breaker installation, rewiring & commercial electrical services. Call 225-545-1284.',
     h1: 'Electrician in Baton Rouge, LA',
     parish: 'East Baton Rouge Parish',
     dispatchInfo: 'Mobile dispatch from our Zachary shop via US-61 / I-110 (approx. 20-25 minutes travel time).',
@@ -107,11 +107,11 @@ export const locations: LocationData[] = [
       }
     ],
     popularServicesInArea: [
-      'Older Home Grounding & Safety Rewiring',
-      'Federal Pacific / Zinsco Panel Replacements',
-      'Commercial Electrical Buildouts & Lighting',
-      'Kitchen & Bath Remodel Circuit Installation',
-      'Real Estate Pre-Purchase Electrical Inspections'
+      'Electrical Safety Inspections in Baton Rouge Homes',
+      'Circuit Breaker Installation & Panel Replacements',
+      'Commercial Electrical Services & Buildouts',
+      'Electrical Rewiring for Older Homes',
+      'Residential Electrical Repairs & Upgrades'
     ],
     image: 'https://images.pexels.com/photos/3615735/pexels-photo-3615735.jpeg?auto=compress&cs=tinysrgb&w=1920',
     imageAlt: 'Electrical wiring installation for a Baton Rouge, LA home renovation',
@@ -142,7 +142,7 @@ export const locations: LocationData[] = [
     serviceSlug: 'electrician',
     serviceTitle: 'Electrician',
     metaTitle: 'Electrician in Baker, LA | Nobles Electrical Services',
-    metaDescription: 'Trusted electrician serving Baker, LA. Based just north in Zachary. Electrical panel replacement, breaker repairs, wiring & inspections. Call 225-545-1284.',
+    metaDescription: 'Trusted residential & commercial electrician in Baker, LA. Electrical panel upgrades, breaker repairs, wiring & EV charger installation. Call 225-545-1284.',
     h1: 'Electrician in Baker, LA',
     parish: 'East Baton Rouge Parish',
     dispatchInfo: 'Directly adjacent to our Zachary headquarters (approx. 8-12 minutes travel time via Hwy 19 / Groom Rd).',
@@ -165,10 +165,10 @@ export const locations: LocationData[] = [
     ],
     popularServicesInArea: [
       'Main Breaker Panel Replacement (100A to 200A)',
-      'GFCI Outlet Installation in Kitchens & Baths',
-      'Meter Base & Service Mast Weatherhead Repairs',
-      'Ceiling Fan & Indoor Lighting Installation',
-      'Appliance Dedicated 120V & 240V Circuits'
+      'Commercial Electrician Services in Baker, LA',
+      'EV Charger Installation & 240V Circuits',
+      'GFCI Outlet & Indoor Lighting Installation',
+      'Electrical Repairs & Meter Base Upgrades'
     ],
     image: 'https://images.pexels.com/photos/28950842/pexels-photo-28950842.jpeg?auto=compress&cs=tinysrgb&w=1920',
     imageAlt: 'Organized circuit breaker panel installed for a Baker, LA homeowner',
